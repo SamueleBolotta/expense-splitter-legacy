@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# output del report
+/tmp/expense_splitter.log
+/tmp/expense_report_input.txt
+report/
+
+# editor
+*.swp
+*.swo
+.DS_Store
