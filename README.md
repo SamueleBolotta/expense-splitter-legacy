@@ -7,7 +7,7 @@ Sistema di gestione spese condivise, versione 2014.
 Scritto da marco nel 2013-2014 per gestire le spese del team durante le trasferte.
 Nessuna dipendenza esterna: gira con `python3` standard.
 
-## Come girarlo
+## Come farlo girare
 
 ```bash
 python3 expenses.py
